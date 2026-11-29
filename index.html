@@ -283,126 +283,159 @@
         </header>
       </article>
 
-      <!--
-        - #PROJECTS
-      -->
+<!--
+  - #PROJECTS
+-->
 
-      <article class="projects" data-page="projects">
+<article class="projects" data-page="projects">
 
-        <header>
-          <h2 class="h2 article-title">Projects</h2>
-        </header>
+  <header>
+    <h2 class="h2 article-title">Projects</h2>
+  </header>
 
-        <section class="projects">
+  <section class="projects">
 
-          <ul class="filter-list">
+    <!-- Category Filters -->
+    <ul class="filter-list">
 
-            <li class="filter-item">
-              <button class="active" data-filter-btn>All</button>
-            </li>
+      <li class="filter-item">
+        <button class="active" data-filter-btn>All</button>
+      </li>
 
-            <li class="filter-item">
-              <button data-filter-btn>Cyber Security</button>
-            </li>
-			
-			            <li class="filter-item">
-              <button data-filter-btn>Personal</button>
-            </li>
+      <li class="filter-item">
+        <button data-filter-btn>Tools</button>
+      </li>
 
-          </ul>
+      <li class="filter-item">
+        <button data-filter-btn>No Category</button>
+      </li>
 
-          <div class="filter-select-box">
+    </ul>
 
-            <button class="filter-select" data-select>
+    <!-- Mobile Category Dropdown -->
+    <div class="filter-select-box">
 
-              <div class="select-value" data-select-value>Select category</div>
+      <button class="filter-select" data-select>
 
-              <div class="select-icon">
-                <ion-icon name="chevron-down"></ion-icon>
-              </div>
+        <div class="select-value" data-select-value>
+          Select category
+        </div>
 
-            </button>
+        <div class="select-icon">
+          <ion-icon name="chevron-down"></ion-icon>
+        </div>
 
-            <ul class="select-list">
+      </button>
 
-              <li class="select-item">
-                <button data-select-item>All</button>
-              </li>
+      <ul class="select-list">
 
-              <li class="select-item">
-                <button data-select-item>Personal</button>
-              </li>
+        <li class="select-item">
+          <button data-select-item>All</button>
+        </li>
 
-              <li class="select-item">
-                <button data-select-item>Cyber Security</button>
-              </li>
+        <li class="select-item">
+          <button data-select-item>Tools</button>
+        </li>
 
-            </ul>
+        <li class="select-item">
+          <button data-select-item>No Category</button>
+        </li>
 
-          </div>
+      </ul>
 
-<ul class="project-list">
+    </div>
 
-            <li class="project-item  active" data-filter-item data-category="cyber security">
-              <a href="https://wiki.nwinfotech.net/" target="_blank">
+    <!-- Projects -->
+    <ul class="project-list">
 
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
+      <!-- Nathan's Info-Tech Wiki -->
+      <li class="project-item active"
+          data-filter-item
+          data-category="no category">
 
-                  <img src="./assets/images/project-1.jpg" alt="Wiki" loading="lazy">
-                </figure>
+        <a href="https://wiki.nwinfotech.net/" target="_blank" rel="noopener noreferrer">
 
-                <h3 class="project-title">Nathan's Info-Tech Wiki</h3>
+          <figure class="project-img">
 
-                <p class="project-category">Cyber Security</p>
+            <div class="project-item-icon-box">
+              <ion-icon name="eye-outline"></ion-icon>
+            </div>
 
-              </a>
-            </li>
+            <img src="./assets/images/project-1.jpg"
+                 alt="Wiki"
+                 loading="lazy">
 
-            <li class="project-item  active" data-filter-item data-category="personal">
-              <a href="https://docs.nwinfotech.net/" target="_blank">
+          </figure>
 
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
+          <h3 class="project-title">Nathan's Info-Tech Wiki</h3>
 
-                  <img src="./assets/images/project-2.jpg" alt="Nathan's Docs" loading="lazy">
-                </figure>
+          <p class="project-category">No Category</p>
 
-                <h3 class="project-title">Nathan's Docs</h3>
+        </a>
 
-                <p class="project-category">Personal</p>
+      </li>
 
-              </a>
-            </li>
+      <!-- Nathan's Docs -->
+      <li class="project-item active"
+          data-filter-item
+          data-category="no category">
 
-            <li class="project-item  active" data-filter-item data-category="cyber security">
-              <a href="https://chromewebstore.google.com/detail/defangit/gpigcfneaimhpnidnnnojakgmlkkdhdc" target="_blank">
+        <a href="https://docs.nwinfotech.net/" target="_blank" rel="noopener noreferrer">
 
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
+          <figure class="project-img">
 
-                  <img src="./assets/images/project-3.jpg" alt="DefangIt" loading="lazy">
-                </figure>
+            <div class="project-item-icon-box">
+              <ion-icon name="eye-outline"></ion-icon>
+            </div>
 
-                <h3 class="project-title">DefangIt</h3>
+            <img src="./assets/images/project-2.jpg"
+                 alt="Nathan's Docs"
+                 loading="lazy">
 
-                <p class="project-category">Cyber Security</p>
+          </figure>
 
-</ul>
+          <h3 class="project-title">Nathan's Docs</h3>
 
-              </a>
-            </li>
-          </ul>
+          <p class="project-category">No Category</p>
 
-        </section>
+        </a>
 
-      </article>
+      </li>
+
+      <!-- DefangIt -->
+      <li class="project-item active"
+          data-filter-item
+          data-category="tools">
+
+        <a href="https://chromewebstore.google.com/detail/defangit/gpigcfneaimhpnidnnnojakgmlkkdhdc"
+           target="_blank"
+           rel="noopener noreferrer">
+
+          <figure class="project-img">
+
+            <div class="project-item-icon-box">
+              <ion-icon name="eye-outline"></ion-icon>
+            </div>
+
+            <img src="./assets/images/project-3.jpg"
+                 alt="DefangIt"
+                 loading="lazy">
+
+          </figure>
+
+          <h3 class="project-title">DefangIt</h3>
+
+          <p class="project-category">Tools</p>
+
+        </a>
+
+      </li>
+
+    </ul>
+
+  </section>
+
+</article>
 
   <!--
     - custom js link
