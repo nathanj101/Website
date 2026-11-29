@@ -195,29 +195,28 @@ const navigationLinks = document.querySelectorAll("[data-nav-link]");
 const pages = document.querySelectorAll("[data-page]");
 
 // Page navigation
-for (let i = 0; i < navigationLinks.length; i++) {
+navigationLinks.forEach(link => {
 
-  navigationLinks[i].addEventListener("click", function () {
+  link.addEventListener("click", function () {
 
-    const selectedPage = this.innerHTML.toLowerCase().trim();
+    const selectedPage = this.dataset.navLink;
 
-    for (let j = 0; j < pages.length; j++) {
+    pages.forEach(page => {
 
-      if (selectedPage === pages[j].dataset.page) {
-        pages[j].classList.add("active");
-      } else {
-        pages[j].classList.remove("active");
-      }
+      page.classList.toggle(
+        "active",
+        page.dataset.page === selectedPage
+      );
 
-    }
+    });
 
     // Update active navigation link
-    navigationLinks.forEach(link => {
-      link.classList.toggle("active", link === this);
+    navigationLinks.forEach(navLink => {
+      navLink.classList.toggle("active", navLink === this);
     });
 
     window.scrollTo(0, 0);
 
   });
 
-}
+});
